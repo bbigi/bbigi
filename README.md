@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner SVG Dinamis -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:111827,100:059669&height=200&section=header&text=Yusran%20Rusydi&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%203D%20Artist%20%E2%80%A2%20Full-Stack%20%26%20Creative%20Technologist&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:111827,100:059669&height=200&section=header&text=Yusran%20Rusydi&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%203D%20Artist%20%E2%80%A2%20Full-Stack%20and%20Creative%20Technologist&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
 <!-- Typing Animation -->
 <a href="https://yusranru-portfolio.vercel.app">
