@@ -5,7 +5,8 @@
 
 <a href="https://yusranru-dev.vercel.app/"><img src="https://img.shields.io/badge/Portofolio_Web-111318?style=for-the-badge&logo=vercel&logoColor=10B981" /></a>&nbsp;&nbsp;
 <a href="https://wa.me/6281242874252"><img src="https://img.shields.io/badge/WhatsApp-059669?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF" /></a>&nbsp;&nbsp;
-<a href="mailto:yusranrusydi3@gmail.com"><img src="https://img.shields.io/badge/Email-111318?style=for-the-badge&logo=gmail&logoColor=F4F4F5" /></a>
+<a href="mailto:yusranrusydi3@gmail.com"><img src="https://img.shields.io/badge/Email-111318?style=for-the-badge&logo=gmail&logoColor=F4F4F5" /></a>&nbsp;&nbsp;
+<a <img src="https://komarev.com/ghpvc/?username=bbigi&label=PROFILE%20VIEWS&color=10B981&base=0&style=for-the-badge" alt="Total Profile Views" /></a>
 
 <br /><br />
 
