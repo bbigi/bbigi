@@ -11,7 +11,7 @@
 <br />
 
 <!-- Quick Navigation Badges -->
-<a href="https://yusranru-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio_Website-0B0B0C?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://yusranru-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio_Website-0B0B0C?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://wa.me/6281242874252"><img src="https://img.shields.io/badge/WhatsApp-059669?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="mailto:yusranrusydi3@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
