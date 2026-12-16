@@ -1,84 +1,41 @@
-<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="obsidian" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070708" />
-      <stop offset="55%" stop-color="#0C0D10" />
-      <stop offset="100%" stop-color="#08120F" />
-    </linearGradient>
-    <radialGradient id="spot" cx="0.78" cy="0.48" r="0.48">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24" />
-      <stop offset="55%" stop-color="#059669" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#070708" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="chrome" x1="0" y1="90" x2="0" y2="235" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="70%" stop-color="#E5E7EB" />
-      <stop offset="100%" stop-color="#6B7280" />
-    </linearGradient>
-    <linearGradient id="orbitStroke" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.9" />
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.4" />
-    </linearGradient>
-    <linearGradient id="scanSweep" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
-    </linearGradient>
-  </defs>
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
 
-  <rect width="1200" height="340" rx="16" fill="url(#obsidian)" />
-  <rect width="1200" height="340" rx="16" fill="url(#spot)" />
+  
+  <rect width="1200" height="300" rx="14" fill="#111318" />
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="13.25" stroke="#232730" stroke-width="1.5" />
 
-  <rect x="0" y="-60" width="1200" height="60" fill="url(#scanSweep)">
-    <animate attributeName="y" from="-60" to="340" dur="6s" repeatCount="indefinite" />
-  </rect>
+  
+  <text x="44" y="42" fill="#A1A1AA" font-size="11.5" letter-spacing="1.4" class="mono">YUSRAN RUSYDI  —  PORTFOLIO &amp; CODE</text>
+  <text x="1156" y="42" fill="#71717A" font-size="11.5" text-anchor="end" letter-spacing="1.2" class="mono">YOGYAKARTA, ID</text>
+  <line x1="44" y1="62" x2="1156" y2="62" stroke="#1E2128" stroke-width="1" />
 
-  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5" />
+  
+  <text x="42" y="142" fill="#F4F4F5" font-size="64" font-weight="800" letter-spacing="-2" class="sans">Yusran</text>
+  <text x="42" y="206" fill="#F4F4F5" font-size="64" font-weight="800" letter-spacing="-2" class="sans">Rusydi<tspan fill="#10B981">.</tspan></text>
 
-  <line x1="48" y1="54" x2="1152" y2="54" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" />
-  <circle cx="54" cy="33" r="3.5" fill="#10B981">
-    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
-  </circle>
-  <text x="68" y="37" fill="#9CA3AF" font-size="11" letter-spacing="2.4" font-family="monospace">ARSIP KARYA // 00—26</text>
-  <text x="600" y="37" fill="#4B5563" font-size="11" text-anchor="middle" letter-spacing="2" font-family="monospace">7.7956° S  110.3695° E</text>
-  <text x="1152" y="37" fill="#10B981" font-size="11" text-anchor="end" letter-spacing="2.2" font-family="monospace">YOGYAKARTA, ID</text>
+  
+  <text x="44" y="256" fill="#A1A1AA" font-size="15.5" font-weight="500" class="sans">Game Developer  ·  3D Artist  ·  Web &amp; Android APK Developer</text>
 
-  <text x="44" y="255" fill="#FFFFFF" fill-opacity="0.022" font-size="168" font-weight="900" letter-spacing="-6" font-family="sans-serif">BBIGI</text>
+  
+  <line x1="740" y1="84" x2="740" y2="262" stroke="#1E2128" stroke-width="1" />
 
-  <text x="48" y="148" fill="url(#chrome)" font-size="68" font-weight="800" letter-spacing="-2.2" font-family="sans-serif">YUSRAN</text>
-  <text x="48" y="216" fill="url(#chrome)" font-size="68" font-weight="800" letter-spacing="-2.2" font-family="sans-serif">RUSYDI<tspan fill="#10B981">.</tspan></text>
+  
+  <text x="776" y="104" fill="#71717A" font-size="11" letter-spacing="1.4" class="mono">01 / GAME</text>
+  <text x="896" y="104" fill="#E4E4E7" font-size="13.5" font-weight="500" class="sans">Godot · Unity · Roblox</text>
+  <line x1="776" y1="122" x2="1156" y2="122" stroke="#1A1D24" stroke-width="1" />
 
-  <line x1="50" y1="246" x2="94" y2="246" stroke="#10B981" stroke-width="2" />
-  <text x="108" y="250" fill="#E5E7EB" font-size="13" font-weight="500" letter-spacing="2.2" font-family="monospace">GAME DEV  /  3D ARTIST  /  WEB &amp; MOBILE APK</text>
+  <text x="776" y="150" fill="#71717A" font-size="11" letter-spacing="1.4" class="mono">02 / 3D ART</text>
+  <text x="896" y="150" fill="#E4E4E7" font-size="13.5" font-weight="500" class="sans">Blender · VRM · Spline</text>
+  <line x1="776" y1="168" x2="1156" y2="168" stroke="#1A1D24" stroke-width="1" />
 
-  <line x1="48" y1="284" x2="770" y2="284" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" />
-  <text x="48" y="309" fill="#6B7280" font-size="10.5" letter-spacing="1.6" font-family="monospace">01. GODOT &amp; UNITY</text>
-  <text x="225" y="309" fill="#6B7280" font-size="10.5" letter-spacing="1.6" font-family="monospace">02. BLENDER &amp; VRM</text>
-  <text x="405" y="309" fill="#6B7280" font-size="10.5" letter-spacing="1.6" font-family="monospace">03. SVELTE / NEXT / R3F</text>
-  <text x="615" y="309" fill="#6B7280" font-size="10.5" letter-spacing="1.6" font-family="monospace">04. ANDROID APK</text>
+  <text x="776" y="196" fill="#71717A" font-size="11" letter-spacing="1.4" class="mono">03 / WEB</text>
+  <text x="896" y="196" fill="#E4E4E7" font-size="13.5" font-weight="500" class="sans">Svelte · Next.js · Astro · R3F</text>
+  <line x1="776" y1="214" x2="1156" y2="214" stroke="#1A1D24" stroke-width="1" />
 
-  <g transform="translate(960, 178)">
-    <g>
-      <ellipse cx="0" cy="0" rx="126" ry="44" transform="rotate(-24)" stroke="url(#orbitStroke)" stroke-width="1.3" fill="none" />
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite" />
-    </g>
-    <g>
-      <ellipse cx="0" cy="0" rx="126" ry="44" transform="rotate(36)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="6 6" fill="none" />
-      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite" />
-    </g>
-    <ellipse cx="0" cy="0" rx="52" ry="116" stroke="#10B981" stroke-opacity="0.28" stroke-width="1" fill="none" />
-    <g>
-      <polygon points="0,-54 46,0 0,54 -46,0" fill="#10B981" fill-opacity="0.06" stroke="#10B981" stroke-width="1.5" />
-      <polygon points="0,-54 20,0 0,54 -20,0" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1" />
-      <line x1="-46" y1="0" x2="46" y2="0" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
-      <circle cx="0" cy="0" r="4.5" fill="#FFFFFF" />
-      <animateTransform attributeName="transform" type="translate" values="0,-5; 0,5; 0,-5" dur="4s" repeatCount="indefinite" />
-    </g>
-    <g>
-      <circle cx="114" cy="0" r="3.5" fill="#10B981" />
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="9s" repeatCount="indefinite" />
-    </g>
-    <text x="0" y="136" fill="#4B5563" font-size="10" text-anchor="middle" letter-spacing="2.2" font-family="monospace">SPATIAL_CORE // REALTIME</text>
-  </g>
+  <text x="776" y="242" fill="#71717A" font-size="11" letter-spacing="1.4" class="mono">04 / MOBILE</text>
+  <text x="896" y="242" fill="#E4E4E7" font-size="13.5" font-weight="500" class="sans">Android APK · Kotlin · ADB</text>
 </svg>
