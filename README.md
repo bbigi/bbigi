@@ -82,10 +82,6 @@
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=bbigi&theme=dark&background=0B0B0C&border=1F2937&stroke=1F2937&ring=10B981&fire=10B981&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=10B981&sideLabels=9CA3AF&dates=6B7280" height="155" />
-
-<br />
-
 **“Menggabungkan kode, visual, dan interaksi untuk membangun pengalaman digital yang bermakna.”**
 
 <br />
