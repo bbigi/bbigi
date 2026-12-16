@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner SVG Dinamis -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:111827,100:059669&height=210&section=header&text=Yusran%20Rusydi&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%203D%20Artist%20%E2%80%A2%20Creative%20Web%20Engineer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0B0C,100:16181D&height=170&section=header&text=YUSRAN%20RUSYDI&fontSize=46&fontColor=FFFFFF&fontAlignY=42&desc=Game%20Developer%20%E2%80%A2%203D%20Artist%20%E2%80%A2%20Creative%20Web%20Engineer&descAlignY=66&descSize=14&descColor=10B981&animation=fadeIn" width="100%" />
 
 <!-- Typing Animation (Terhubung ke yusranru-dev.vercel.app) -->
 <a href="https://yusranru-dev.vercel.app/">
@@ -82,7 +82,7 @@
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bbigi&bg_color=0B0B0C&color=9CA3AF&line=10B981&point=FFFFFF&area=true&area_color=059669&hide_border=true" width="100%" />
+<img src="https://streak-stats.demolab.com?user=bbigi&theme=dark&background=0B0B0C&border=1F2937&stroke=1F2937&ring=10B981&fire=10B981&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=10B981&sideLabels=9CA3AF&dates=6B7280" height="155" />
 
 <br />
 
