@@ -17,7 +17,8 @@
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=bbigi&show_icons=true&bg_color=111318&border_color=232730&title_color=10B981&icon_color=10B981&text_color=D4D4D8&hide_rank=true" height="155" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bbigi&layout=compact&bg_color=111318&border_color=232730&title_color=10B981&text_color=D4D4D8" height="155" />
+<!-- 5. STATISTIK PUBLIK GITHUB (TANPA TOKEN & BEBAS ANGKA 0) -->
+<img src="https://github-readme-stats.vercel.app/api?username=bbigi&show_icons=true&bg_color=111318&border_color=232730&title_color=10B981&icon_color=10B981&text_color=D4D4D8&hide_rank=true&hide=commits,prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bbigi&layout=compact&langs_count=8&hide=css,blade,html&bg_color=111318&border_color=232730&title_color=10B981&text_color=D4D4D8" height="150" />
 
 </div>
