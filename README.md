@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bbigi/bbigi/main/header.svg?v=2" width="100%" alt="Yusran Rusydi" />
-
+<img src="https://github.com/bbigi/bbigi/blob/main/header.svg?raw=true&v=5" width="100%" alt="Yusran Rusydi" />
 <br /><br />
 
 <a href="https://yusranru-dev.vercel.app/"><img src="https://img.shields.io/badge/Portofolio_Web-111318?style=for-the-badge&logo=vercel&logoColor=10B981" /></a>&nbsp;&nbsp;
