@@ -1,71 +1,62 @@
 <div align="center">
 
-<!-- Header Banner SVG Dinamis (Bebas Error XML) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:111827,100:059669&height=200&section=header&text=Yusran%20Rusydi&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%203D%20Artist%20%E2%80%A2%20Full-Stack%20and%20Creative%20Technologist&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<!-- Header Banner SVG Dinamis -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:111827,100:059669&height=210&section=header&text=Yusran%20Rusydi&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%203D%20Artist%20%E2%80%A2%20Creative%20Web%20Engineer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
-<!-- Typing Animation -->
-<a href="https://yusranru-portfolio.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=10B981&center=true&vCenter=true&width=680&lines=Building+interactive+2D%2F2.5D+games+in+Godot+%26+Unity;Crafting+3D+characters%2C+rigging+%26+VRM+models+in+Blender;Developing+modern+web+apps+with+Next.js%2C+Astro%2C+Laravel+%26+Three.js;Optimizing+Debian+Linux+%26+Android+workflows" alt="Typing SVG" />
+<!-- Typing Animation (Terhubung ke yusranru-dev.vercel.app) -->
+<a href="https://yusranru-dev.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Building+narrative+2D%2F2.5D+games+in+Godot+%26+Unity;Crafting+3D+characters%2C+rigging+%26+VRM+models+in+Blender;Engineering+interactive+web+experiences+with+Next.js%2C+Astro+%26+Three.js;Optimizing+Debian+Linux+%26+Android+workflows" alt="Typing SVG" />
 </a>
 
 <br />
 
-<!-- Quick Navigation Badges -->
-<a href="https://yusranru-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio_Website-0B0B0C?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<!-- Navigation & Contact Badges -->
+<a href="https://yusranru-dev.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-0B0B0C?style=for-the-badge&logo=vercel&logoColor=10B981" /></a>
 <a href="https://wa.me/6281242874252"><img src="https://img.shields.io/badge/WhatsApp-059669?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="mailto:yusranrusydi3@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
----
-
-### Tentang Saya
-
-Mahasiswa Informatika semester 7 di **Universitas Sarjanawiyata Tamansiswa, Yogyakarta** yang berfokus pada persimpangan antara **rekayasa perangkat lunak, pengembangan game, visual 3D, dan pengembangan web interaktif**.
-
-* **Game & Interactive:** Mengembangkan game berbasis narasi dan atmosfer menggunakan **Godot** & **Unity**, serta eksplorasi lingkungan di **Roblox Studio**.
-* **3D & Spatial:** Pemodelan karakter bergaya (*stylized*), *custom rigging*, dan aset berformat **VRM** di **Blender** maupun **Spline**.
-* **Web & Creative Engineering:** Membangun aplikasi web, dasbor, dan situs interaktif menggunakan **Next.js**, **Astro**, **React**, **Laravel**, **Tailwind CSS**, **GSAP**, dan **Three.js / React Three Fiber**.
-* **Data, Backend & Tooling:** Pengelolaan basis data dengan **MySQL** & **Supabase**, pengujian API via **Postman**, analisis data dengan **Python / SPSS**, serta optimalisasi sistem **Linux (Debian)** dan **Android (ADB)**.
-
----
-
-### Proyek Unggulan
+<br />
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>The Archive Custodian</h4>
-      <p>Game distopia berbasis cerita dengan pendekatan visual 2D dan 2.5D yang dikembangkan menggunakan <strong>Godot</strong>.</p>
+    <td width="55%" valign="top">
+      <h3>Tentang Saya</h3>
+      <p>
+        Mahasiswa Informatika semester 7 di <strong>Universitas Sarjanawiyata Tamansiswa, Yogyakarta</strong> yang bergerak di persimpangan antara <strong>rekayasa perangkat lunak, pengembangan game, seni 3D, dan web interaktif</strong>.
+      </p>
       <ul>
-        <li>Sistem narasi & dialog interaktif</li>
-        <li>Desain atmosfer & eksplorasi</li>
-        <li>UI/UX & alur permainan</li>
+        <li><strong>Game & Interactive:</strong> Membangun game berbasis narasi dan atmosfer di <strong>Godot</strong>, <strong>Unity</strong>, dan <strong>Roblox Studio</strong>.</li>
+        <li><strong>3D & Spatial:</strong> Pemodelan karakter bergaya (<em>stylized</em>), <em>custom rigging</em>, dan aset berformat <strong>VRM</strong> menggunakan <strong>Blender</strong> & <strong>Spline</strong>.</li>
+        <li><strong>Creative Web:</strong> Merancang antarmuka modern dan visualisasi WebGL dengan <strong>Next.js</strong>, <strong>Astro</strong>, <strong>React</strong>, <strong>Laravel</strong>, <strong>GSAP</strong>, dan <strong>Three.js</strong>.</li>
+        <li><strong>System & Data:</strong> Pengelolaan data dengan <strong>MySQL</strong>, <strong>Supabase</strong>, <strong>Python</strong>, serta optimalisasi sistem <strong>Debian Linux</strong> & <strong>Android (ADB)</strong>.</li>
       </ul>
-      <code>Godot</code> <code>GDScript</code> <code>2.5D</code>
     </td>
-    <td width="33%" valign="top">
-      <h4>Berastoken</h4>
-      <p>Pengalaman web interaktif 3D berbasis browser yang memanfaatkan <strong>Three.js</strong> untuk visualisasi objek real-time.</p>
+    <td width="45%" valign="top">
+      <h3>Kolaborasi & Layanan</h3>
+      <p>
+        Terbuka untuk diskusi proyek kreatif, pengembangan sistem, maupun kerja lepas:
+      </p>
       <ul>
-        <li>Rendering & pencahayaan 3D</li>
-        <li>Interaksi & animasi kamera</li>
-        <li>Optimalisasi performa WebGL</li>
+        <li><strong>3D & Karakter:</strong> Karakter 3D di Blender, pembuatan model VRM, serta Mixamo & <em>custom rigging</em>.</li>
+        <li><strong>Game Development:</strong> Prototipe gameplay, sistem UI/UX game, dan dukungan teknis Godot / Unity.</li>
+        <li><strong>Web & Sistem:</strong> Aplikasi web berbasis Next.js, Astro, maupun Laravel serta visualisasi 3D interaktif (Three.js).</li>
+        <li><strong>Optimalisasi Perangkat:</strong> Konfigurasi dan peningkatan performa Android via ADB serta environment Linux.</li>
       </ul>
-      <code>Three.js</code> <code>WebGL</code> <code>JavaScript</code>
-    </td>
-    <td width="33%" valign="top">
-      <h4>JalaSEO & Jalawarta</h4>
-      <p>Platform manajemen SEO dan penjadwalan konten otomatis berbasis <strong>Laravel</strong> untuk menyederhanakan alur publikasi digital.</p>
-      <ul>
-        <li>Arsitektur dasbor & pelaporan</li>
-        <li>Otomasi alur konten</li>
-        <li>Integrasi sistem web modern</li>
-      </ul>
-      <code>Laravel</code> <code>PHP</code> <code>MySQL</code>
     </td>
   </tr>
 </table>
+
+---
+
+### Proyek Unggulan (Otomatis dari Repositori Terbaik)
+
+<!--START_SECTION:top-repos-->
+<p align="center">
+  <em>Menampilkan repositori publik terbaik berdasarkan jumlah stars dan pembaruan terbaru.</em>
+</p>
+<!--END_SECTION:top-repos-->
 
 ---
 
@@ -82,26 +73,22 @@ Mahasiswa Informatika semester 7 di **Universitas Sarjanawiyata Tamansiswa, Yogy
 
 ---
 
-### Layanan & Kolaborasi
-
-Terbuka untuk diskusi proyek kreatif, pengembangan perangkat lunak, maupun peluang kerja lepas:
-
-* **3D & Karakter:** Pemodelan karakter 3D di Blender, pembuatan aset VRM, serta Mixamo & *custom rigging*.
-* **Game Development:** Pembuatan prototipe game, mekanik gameplay, dan dukungan teknis di Godot atau Unity.
-* **Web & Sistem:** Pengembangan aplikasi web berbasis Next.js, Astro, maupun Laravel, visualisasi 3D interaktif (Three.js), serta optimalisasi performa Android (ADB) dan Linux.
-
----
-
 <div align="center">
+
+### Aktivitas & Statistik GitHub
+
+<img src="https://github-readme-stats.vercel.app/api?username=bbigi&show_icons=true&bg_color=0B0B0C&border_color=1F2937&title_color=10B981&icon_color=10B981&text_color=D1D5DB&hide_rank=true" height="155" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bbigi&layout=compact&bg_color=0B0B0C&border_color=1F2937&title_color=10B981&text_color=D1D5DB" height="155" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bbigi&bg_color=0B0B0C&color=9CA3AF&line=10B981&point=FFFFFF&area=true&area_color=059669&hide_border=true" width="100%" />
+
+<br />
 
 **“Menggabungkan kode, visual, dan interaksi untuk membangun pengalaman digital yang bermakna.”**
 
 <br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=bbigi&show_icons=true&bg_color=0B0B0C&border_color=1F2937&title_color=10B981&icon_color=10B981&text_color=D1D5DB&hide_rank=true" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bbigi&layout=compact&bg_color=0B0B0C&border_color=1F2937&title_color=10B981&text_color=D1D5DB" height="150" />
-
-<br /><br />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=bbigi&label=Profile%20Views&color=059669&style=flat-square)
 
