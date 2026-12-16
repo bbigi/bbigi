@@ -1,0 +1,47 @@
+<svg width="1200" height="295" viewBox="0 0 1200 295" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="0" y="0" width="620" height="295" rx="14" fill="#111318" stroke="#232730" stroke-width="1.5" />
+  
+  <text x="32" y="42" fill="#10B981" font-size="12" font-weight="600" letter-spacing="1.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TENTANG SAYA</text>
+  <line x1="32" y1="60" x2="588" y2="60" stroke="#232730" stroke-width="1" />
+
+  <text x="32" y="96" fill="#F4F4F5" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Mahasiswa Informatika — Universitas Sarjanawiyata Tamansiswa</text>
+  
+  <text x="32" y="130" fill="#D4D4D8" font-size="14" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Sehari-hari merancang game 2D/2.5D berbasis narasi, membuat model</text>
+  <text x="32" y="152" fill="#D4D4D8" font-size="14" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">karakter 3D dan aset VRM, mengembangkan aplikasi web modern, serta</text>
+  <text x="32" y="174" fill="#D4D4D8" font-size="14" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">merakit aplikasi Android (APK) dan mengoptimalkan sistem Linux.</text>
+
+  <text x="32" y="212" fill="#A1A1AA" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Terbiasa mengerjakan alur produksi secara utuh: desain antarmuka di Figma,</text>
+  <text x="32" y="233" fill="#A1A1AA" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">aset 3D di Blender, hingga kode produksi di Svelte, Next.js, Godot, &amp; Android.</text>
+
+  <line x1="32" y1="256" x2="588" y2="256" stroke="#1E2128" stroke-width="1" />
+  <circle cx="38" cy="275" r="3.5" fill="#10B981" />
+  <text x="50" y="279" fill="#A1A1AA" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Terbuka untuk kolaborasi proyek &amp; pekerjaan lepas</text>
+
+
+  
+  <rect x="640" y="0" width="560" height="295" rx="14" fill="#111318" stroke="#232730" stroke-width="1.5" />
+
+  <text x="672" y="42" fill="#10B981" font-size="12" font-weight="600" letter-spacing="1.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">FOKUS &amp; LAYANAN</text>
+  <line x1="672" y1="60" x2="1168" y2="60" stroke="#232730" stroke-width="1" />
+
+  
+  <circle cx="678" cy="91" r="3" fill="#10B981" />
+  <text x="692" y="96" fill="#F4F4F5" font-size="14.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Web &amp; Aplikasi Android (APK)</text>
+  <text x="692" y="116" fill="#A1A1AA" font-size="13" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Pengembangan web (Svelte, Next.js, Astro, Laravel) &amp; build APK Android.</text>
+
+  
+  <circle cx="678" cy="147" r="3" fill="#10B981" />
+  <text x="692" y="152" fill="#F4F4F5" font-size="14.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Pengembangan Game (2D / 2.5D)</text>
+  <text x="692" y="172" fill="#A1A1AA" font-size="13" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Prototipe gameplay, sistem narasi, dan UI/UX game di Godot &amp; Unity.</text>
+
+  
+  <circle cx="678" cy="203" r="3" fill="#10B981" />
+  <text x="692" y="208" fill="#F4F4F5" font-size="14.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Karakter 3D, Rigging &amp; VRM</text>
+  <text x="692" y="228" fill="#A1A1AA" font-size="13" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Pemodelan stylized di Blender, aset VRM siap pakai, &amp; Mixamo rigging.</text>
+
+  
+  <circle cx="678" cy="259" r="3" fill="#10B981" />
+  <text x="692" y="264" fill="#F4F4F5" font-size="14.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Optimalisasi Sistem &amp; Perangkat</text>
+  <text x="692" y="284" fill="#A1A1AA" font-size="13" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Inter, sans-serif">Konfigurasi performa Android lewat ADB &amp; environment Debian Linux.</text>
+</svg>
